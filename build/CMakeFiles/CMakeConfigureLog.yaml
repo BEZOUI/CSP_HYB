@@ -1,0 +1,1938 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/uname"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/uname"
+      - "/Users/madanibezoui/.juliaup/bin/uname"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/uname"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/uname"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Darwin - 24.5.0 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/gmake"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/gmake"
+      - "/Users/madanibezoui/.juliaup/bin/gmake"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/gmake"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/gmake"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/opt/X11/bin/gmake"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/gmake"
+      - "/Library/Apple/usr/bin/gmake"
+      - "/Library/TeX/texbin/gmake"
+      - "/Users/madanibezoui/.dotnet/tools/gmake"
+      - "/opt/homebrew/bin/gmake"
+      - "/opt/anaconda3/bin/gmake"
+      - "/opt/anaconda3/condabin/gmake"
+      - "/usr/local/share/dotnet/gmake"
+      - "/usr/local/share/dotnet/tools/gmake"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/make"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/make"
+      - "/Users/madanibezoui/.juliaup/bin/make"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/make"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/make"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/make"
+      - "/usr/local/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/c++"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/c++"
+      - "/Users/madanibezoui/.juliaup/bin/c++"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/c++"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/c++"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/c++"
+      - "/usr/local/bin/c++"
+      - "/System/Cryptexes/App/usr/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is AppleClang, found in:
+        /Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/4.2.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:290 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/usr/bin/c++" "-E" "apple-sdk.cpp"
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 382 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.cpp" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/objcopy"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/objcopy"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/objcopy"
+      - "/Users/madanibezoui/.juliaup/bin/objcopy"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/objcopy"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/objcopy"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/opt/X11/bin/objcopy"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/objcopy"
+      - "/Library/Apple/usr/bin/objcopy"
+      - "/Library/TeX/texbin/objcopy"
+      - "/Users/madanibezoui/.dotnet/tools/objcopy"
+      - "/opt/homebrew/bin/objcopy"
+      - "/opt/anaconda3/bin/objcopy"
+      - "/opt/anaconda3/condabin/objcopy"
+      - "/usr/local/share/dotnet/objcopy"
+      - "/usr/local/share/dotnet/tools/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/readelf"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/readelf"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/readelf"
+      - "/Users/madanibezoui/.juliaup/bin/readelf"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/readelf"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/readelf"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/opt/X11/bin/readelf"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/readelf"
+      - "/Library/Apple/usr/bin/readelf"
+      - "/Library/TeX/texbin/readelf"
+      - "/Users/madanibezoui/.dotnet/tools/readelf"
+      - "/opt/homebrew/bin/readelf"
+      - "/opt/anaconda3/bin/readelf"
+      - "/opt/anaconda3/condabin/readelf"
+      - "/usr/local/share/dotnet/readelf"
+      - "/usr/local/share/dotnet/tools/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/dlltool"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/dlltool"
+      - "/Users/madanibezoui/.juliaup/bin/dlltool"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/dlltool"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/dlltool"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/opt/X11/bin/dlltool"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/dlltool"
+      - "/Library/Apple/usr/bin/dlltool"
+      - "/Library/TeX/texbin/dlltool"
+      - "/Users/madanibezoui/.dotnet/tools/dlltool"
+      - "/opt/homebrew/bin/dlltool"
+      - "/opt/anaconda3/bin/dlltool"
+      - "/opt/anaconda3/condabin/dlltool"
+      - "/usr/local/share/dotnet/dlltool"
+      - "/usr/local/share/dotnet/tools/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/addr2line"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/addr2line"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/addr2line"
+      - "/Users/madanibezoui/.juliaup/bin/addr2line"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/addr2line"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/addr2line"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/opt/X11/bin/addr2line"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/addr2line"
+      - "/Library/Apple/usr/bin/addr2line"
+      - "/Library/TeX/texbin/addr2line"
+      - "/Users/madanibezoui/.dotnet/tools/addr2line"
+      - "/opt/homebrew/bin/addr2line"
+      - "/opt/anaconda3/bin/addr2line"
+      - "/opt/anaconda3/condabin/addr2line"
+      - "/usr/local/share/dotnet/addr2line"
+      - "/usr/local/share/dotnet/tools/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/tapi"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/tapi"
+      - "/Users/madanibezoui/.juliaup/bin/tapi"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/tapi"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/opt/X11/bin/tapi"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/Library/TeX/texbin/tapi"
+      - "/Users/madanibezoui/.dotnet/tools/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/opt/anaconda3/bin/tapi"
+      - "/opt/anaconda3/condabin/tapi"
+      - "/usr/local/share/dotnet/tapi"
+      - "/usr/local/share/dotnet/tools/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Platform/Darwin.cmake:76 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/"
+      - "/Users/madanibezoui/.juliaup/bin/"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Applications/Topaz Gigapixel AI.app/Contents/Resources/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/TeX/texbin/"
+      - "/Users/madanibezoui/.dotnet/tools/"
+      - "/opt/homebrew/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/condabin/"
+      - "/usr/local/share/dotnet/"
+      - "/usr/local/share/dotnet/tools/"
+    searched_directories:
+      - "/Users/madanibezoui/.antigravity/antigravity/bin/install_name_tool"
+      - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin/install_name_tool"
+      - "/Users/madanibezoui/.juliaup/bin/install_name_tool"
+      - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin/install_name_tool"
+      - "/Users/madanibezoui/hadoop-3.4.0/bin/install_name_tool"
+      - "/Library/Frameworks/Python.framework/Versions/3.10/bin/install_name_tool"
+      - "/usr/local/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN"
+      binary: "/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9f9fe/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_9f9fe.dir/build.make CMakeFiles/cmTC_9f9fe.dir/build
+        Building CXX object CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch x86_64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Apple clang version 13.0.0 (clang-1300.0.29.30)
+        Target: x86_64-apple-darwin24.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+        clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -fno-rounding-math -munwind-tables -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -debugger-tuning=lldb -target-linker-version 711 -v -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0 -dependency-file CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -stdlib=libc++ -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -fdebug-compilation-dir /Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+nullptrToBoolConversion -clang-vendor-feature=+messageToSelfInClassMethodIdReturnType -clang-vendor-feature=+disableInferNewAvailabilityFromInit -clang-vendor-feature=+disableNeonImmediateRangeCheck -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+revert09abecef7bbf -mllvm -disable-aligned-alloc-awareness=1 -mllvm -enable-dse-memoryssa=0 -o CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 13.0.0 (clang-1300.0.29.30) default target x86_64-apple-darwin24.5.0
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/local/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        Linking CXX executable cmTC_9f9fe
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9f9fe.dir/link.txt --verbose=1
+        Apple clang version 13.0.0 (clang-1300.0.29.30)
+        Target: x86_64-apple-darwin24.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o cmTC_9f9fe -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-711
+        BUILD 21:57:11 Nov 17 2021
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+        Library search paths:
+        	/usr/local/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        /usr/bin/c++  -arch x86_64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_9f9fe
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:122 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/local/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        end of search list found
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        implicit include dirs: [/usr/local/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9f9fe/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_9f9fe.dir/build.make CMakeFiles/cmTC_9f9fe.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch x86_64   -v -Wl -v -MD -MT CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Apple clang version 13.0.0 (clang-1300.0.29.30)]
+        ignore line: [Target: x86_64-apple-darwin24.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -fno-rounding-math -munwind-tables -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -debugger-tuning=lldb -target-linker-version 711 -v -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0 -dependency-file CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -stdlib=libc++ -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -fdebug-compilation-dir /Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/CMakeScratch/TryCompile-Eg40SN -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+nullptrToBoolConversion -clang-vendor-feature=+messageToSelfInClassMethodIdReturnType -clang-vendor-feature=+disableInferNewAvailabilityFromInit -clang-vendor-feature=+disableNeonImmediateRangeCheck -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+revert09abecef7bbf -mllvm -disable-aligned-alloc-awareness=1 -mllvm -enable-dse-memoryssa=0 -o CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 13.0.0 (clang-1300.0.29.30) default target x86_64-apple-darwin24.5.0]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_9f9fe]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9f9fe.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 13.0.0 (clang-1300.0.29.30)]
+        ignore line: [Target: x86_64-apple-darwin24.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o cmTC_9f9fe -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.osx.a]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.0.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_9f9fe] ==> ignore
+          arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_9f9fe.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'CXX': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
+        Library search paths: [;/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld  PROJECT:ld64-711
+      BUILD 21:57:11 Nov 17 2021
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 13.0.0, (clang-1300.0.29.30) (static support for 27, runtime is 27)
+      TAPI support using: Apple TAPI version 13.0.0 (tapi-1300.0.6.5)
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:18 (find_package)"
+    name: "tinyxml2"
+    configs:
+      -
+        filename: "tinyxml2Config.cmake"
+        kind: "cmake"
+      -
+        filename: "tinyxml2-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "tinyxml2"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/pkgRedirects/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/Documents/Projects/csp_fev_26/build/CMakeFiles/pkgRedirects/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.antigravity/antigravity/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.antigravity/antigravity/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.nvm/versions/node/v24.11.0/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.nvm/versions/node/v24.11.0/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.juliaup/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/.juliaup/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/hadoop-3.4.0/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/madanibezoui/hadoop-3.4.0/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/Python.framework/Versions/3.10/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/Python.framework/Versions/3.10/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/tinyxml2-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/lib/cmake/tinyxml2/tinyxml2Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/local/lib/cmake/tinyxml2/tinyxml2-config.cmake"
+      mode: "config"
+      version: "11.0.0"
+    search_context:
+      ENV{PATH}:
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "//Applications/Topaz Gigapixel AI.app/Contents/Resources/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Library/TeX/texbin"
+        - "~/.dotnet/tools"
+        - "/opt/homebrew/bin"
+        - "/Users/madanibezoui/.antigravity/antigravity/bin"
+        - "/Users/madanibezoui/.nvm/versions/node/v24.11.0/bin"
+        - "/Users/madanibezoui/.juliaup/bin"
+        - "/opt/anaconda3/bin"
+        - "/opt/anaconda3/condabin"
+        - "/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/bin"
+        - "/Users/madanibezoui/hadoop-3.4.0/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.10/bin"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+        - "/usr/local/share/dotnet"
+        - "/usr/local/share/dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+...
